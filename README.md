@@ -21,7 +21,7 @@ A browser extension for Chrome, Arc, and Firefox that automatically renames down
 
 #### From Chrome Web Store (Recommended)
 
-*Coming soon - pending Chrome Web Store review*
+[Install from Chrome Web Store](https://chromewebstore.google.com/detail/zendesk-file-renamer/ofbnpgkgedemkdmhlcbbmlakgbkbccff)
 
 #### Manual Installation (Developer Mode)
 
@@ -42,7 +42,7 @@ A browser extension for Chrome, Arc, and Firefox that automatically renames down
 
 #### From Firefox Add-ons (Recommended)
 
-*Coming soon - pending Mozilla review*
+[Install from Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/zendesk-file-renamer/)
 
 #### Manual Installation (Temporary)
 
